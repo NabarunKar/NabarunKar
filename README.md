@@ -48,8 +48,8 @@ I enjoy building end-to-end applications and working across APIs, databases, inf
 ### [Filmoid](https://github.com/NabarunKar/filmoid)
 Movie recommendation web application combining a React frontend, FastAPI backend, and SVD-based recommendation system.
 
-### [Reddit Video Downloader](https://github.com/NabarunKar/reddit-video-downloader)
-Browser-based Reddit video downloader using a Tampermonkey userscript and FFmpeg WebAssembly to combine video and audio streams.
+### [CrushedPlay](https://github.com/NabarunKar/CrushedPlay)
+Peer-to-peer watch party application using WebRTC to stream local video files directly between browsers, with OPFS-based storage and synchronized playback. Built with React, TypeScript, Node.js, Express, and WebSockets.
 
 ### [Portfolio](https://nabarunkar.vercel.app/)
 Personal portfolio showcasing projects, experience, and technical work.
