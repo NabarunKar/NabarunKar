@@ -57,9 +57,7 @@ Personal portfolio showcasing projects, experience, and technical work.
 
 ## 📊 GitHub Stats
 
-![Nabarun's GitHub Stats](https://github-readme-stats.vercel.app/api?username=NabarunKar&show_icons=true&hide_border=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NabarunKar&layout=compact&hide_border=true&theme=github_dark)
+![Top Languages](./profile/top-langs.svg)
 
 ---
 
